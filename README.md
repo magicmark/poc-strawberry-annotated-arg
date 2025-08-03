@@ -1,0 +1,1 @@
+# poc-strawberry-annotated-arg
